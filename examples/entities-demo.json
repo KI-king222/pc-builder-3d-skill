@@ -1,0 +1,32 @@
+[
+  {
+    "type": "pc",
+    "kind": "system",
+    "variant": "stealth",
+    "position": [0, 0, 0],
+    "options": {
+      "case": "mid",
+      "form": "atx",
+      "ram": 2,
+      "gpu": { "preset": "standard" },
+      "cooler": { "preset": "tower" }
+    },
+    "name": "demo-system"
+  },
+  {
+    "type": "pc",
+    "kind": "gpu",
+    "variant": "rgb",
+    "position": [4, 0, 0],
+    "options": { "preset": "flagship" },
+    "name": "demo-gpu-flagship"
+  },
+  {
+    "type": "pc",
+    "kind": "cooler",
+    "variant": "white",
+    "position": [8, 0, 0],
+    "options": { "preset": "dual" },
+    "name": "demo-cooler-dual"
+  }
+]
